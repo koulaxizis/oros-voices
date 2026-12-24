@@ -1,0 +1,43 @@
+name: Mirror models
+
+# Copies the files listed in sources.json from upstream, unchanged and
+# hash-checked (tools/mirror.py), and commits them with index.json to the
+# branch that was pushed. Pull requests only check the hashes.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["sources.json", "tools/mirror.py", ".github/workflows/mirror.yml"]
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 tools/test_mirror.py
+      - run: python3 tools/mirror.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python3 tools/mirror.py --check
+      - name: Commit the copies
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Mirror models from sources.json (tools/mirror.py)"
+          git push
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 tools/test_mirror.py
+      - run: python3 tools/mirror.py --check
