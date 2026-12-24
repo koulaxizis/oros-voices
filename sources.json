@@ -1,0 +1,113 @@
+{
+ "note": "What tools/mirror.py copies from Hugging Face, unchanged. 'revision' pins the upstream commit; 'main' is resolved to a commit on the first run and written to index.json, which later runs keep.",
+ "hf": [
+  {
+   "dir": "piper-es-davefx",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+    "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx.json",
+    "es/es_ES/davefx/medium/MODEL_CARD",
+    "nl/nl_BE/rdh/medium/MODEL_CARD"
+   ],
+   "licence": "CC0: recordings OHF-Voice voice-datasets (davefx), CC0; fine-tuned from the rdh base model (nl_BE, one Flemish speaker, CC0); voice es_ES-davefx-medium of rhasspy/piper-voices (repository MIT) (piper-es-davefx/LICENSE)"
+  },
+  {
+   "dir": "piper-it-paola",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "it/it_IT/paola/medium/it_IT-paola-medium.onnx",
+    "it/it_IT/paola/medium/it_IT-paola-medium.onnx.json",
+    "it/it_IT/paola/medium/MODEL_CARD",
+    "en/en_US/hifi_tts_92/medium/MODEL_CARD"
+   ],
+   "licence": "CC BY 4.0: recordings OHF-Voice voice-datasets (paola), CC0; fine-tuned from the hifi_tts_92 base model (Hi-Fi TTS reader 92, Cori Samuel; CC BY 4.0, NVIDIA); voice it_IT-paola-medium of rhasspy/piper-voices (repository MIT) (piper-it-paola/LICENSE)"
+  },
+  {
+   "dir": "piper-pt-tugao",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "pt/pt_PT/tugão/medium/pt_PT-tugão-medium.onnx",
+    "pt/pt_PT/tugão/medium/pt_PT-tugão-medium.onnx.json",
+    "pt/pt_PT/tugão/medium/MODEL_CARD",
+    "en/en_US/hifi_tts_92/medium/MODEL_CARD"
+   ],
+   "licence": "CC BY 4.0: recordings OHF-Voice voice-datasets (tugão), CC0; fine-tuned from the hifi_tts_92 base model (Hi-Fi TTS reader 92, Cori Samuel; CC BY 4.0, NVIDIA); voice pt_PT-tugão-medium of rhasspy/piper-voices (repository MIT) (piper-pt-tugao/LICENSE)"
+  },
+  {
+   "dir": "piper-ro-mihai",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx",
+    "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx.json",
+    "ro/ro_RO/mihai/medium/MODEL_CARD",
+    "nl/nl_BE/rdh/medium/MODEL_CARD"
+   ],
+   "licence": "CC0: recordings OHF-Voice voice-datasets (mihai), CC0; fine-tuned from the rdh base model (nl_BE, one Flemish speaker, CC0); voice ro_RO-mihai-medium of rhasspy/piper-voices (repository MIT) (piper-ro-mihai/LICENSE)"
+  },
+  {
+   "dir": "piper-fi-harri",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx",
+    "fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx.json",
+    "fi/fi_FI/harri/medium/MODEL_CARD",
+    "nl/nl_BE/rdh/medium/MODEL_CARD"
+   ],
+   "licence": "CC0: recordings Finnish single speaker speech dataset (CSS10, Harri), CC0; fine-tuned from the rdh base model (nl_BE, one Flemish speaker, CC0); voice fi_FI-harri-medium of rhasspy/piper-voices (repository MIT) (piper-fi-harri/LICENSE)"
+  },
+  {
+   "dir": "piper-hu-anna",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "hu/hu_HU/anna/medium/hu_HU-anna-medium.onnx",
+    "hu/hu_HU/anna/medium/hu_HU-anna-medium.onnx.json",
+    "hu/hu_HU/anna/medium/MODEL_CARD",
+    "en/en_US/hifi_tts_92/medium/MODEL_CARD"
+   ],
+   "licence": "CC BY 4.0: recordings OHF-Voice voice-datasets (anna), CC0; fine-tuned from the hifi_tts_92 base model (Hi-Fi TTS reader 92, Cori Samuel; CC BY 4.0, NVIDIA); voice hu_HU-anna-medium of rhasspy/piper-voices (repository MIT) (piper-hu-anna/LICENSE)"
+  },
+  {
+   "dir": "piper-cs-jirka",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx",
+    "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx.json",
+    "cs/cs_CZ/jirka/medium/MODEL_CARD",
+    "en/en_US/hifi_tts_92/medium/MODEL_CARD"
+   ],
+   "licence": "CC BY 4.0: recordings OHF-Voice voice-datasets (jirka), CC0; fine-tuned from the hifi_tts_92 base model (Hi-Fi TTS reader 92, Cori Samuel; CC BY 4.0, NVIDIA); voice cs_CZ-jirka-medium of rhasspy/piper-voices (repository MIT) (piper-cs-jirka/LICENSE)"
+  },
+  {
+   "dir": "piper-pl-gosia",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "pl/pl_PL/gosia/medium/pl_PL-gosia-medium.onnx",
+    "pl/pl_PL/gosia/medium/pl_PL-gosia-medium.onnx.json",
+    "pl/pl_PL/gosia/medium/MODEL_CARD",
+    "en/en_US/hifi_tts_92/medium/MODEL_CARD"
+   ],
+   "licence": "CC BY 4.0: recordings OHF-Voice voice-datasets (gosia), CC0; fine-tuned from the hifi_tts_92 base model (Hi-Fi TTS reader 92, Cori Samuel; CC BY 4.0, NVIDIA); voice pl_PL-gosia-medium of rhasspy/piper-voices (repository MIT) (piper-pl-gosia/LICENSE)"
+  },
+  {
+   "dir": "piper-sq-edon",
+   "repo": "rhasspy/piper-voices",
+   "revision": "main",
+   "files": [
+    "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx",
+    "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx.json",
+    "sq/sq_AL/edon/medium/MODEL_CARD",
+    "nl/nl_BE/rdh/medium/MODEL_CARD"
+   ],
+   "licence": "CC0: recordings folsh.ai (Edon Sekiraqa), CC0; fine-tuned from the rdh base model (nl_BE, one Flemish speaker, CC0); voice sq_AL-edon-medium of rhasspy/piper-voices (repository MIT) (piper-sq-edon/LICENSE)"
+  }
+ ]
+}
